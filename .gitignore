@@ -37,3 +37,7 @@ Thumbs.db
 *.tmp
 *.swp
 .cache/
+
+# Data directory (experiment results)
+data/*.jsonl
+data/**/*
