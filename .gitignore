@@ -1,0 +1,39 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtualenvs and build dirs
+.Python
+env/
+build/
+lib/python*/site-packages/
+lib64/python*/site-packages/
+.eggs/
+.egg-info/
+MANIFEST
+
+# Testing and coverage
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+
+# IDE
+.vscode/
+.sublime-workspace
+.sublime-project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local environment and logs
+*.env
+*.log
+*.out
+*.tmp
+*.swp
+.cache/

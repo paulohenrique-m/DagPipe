@@ -1,0 +1,14 @@
+[project]
+name = "dagpipe"
+version = "0.1.0"
+description = "Local LLM DAG Lab"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain-ollama",
+    "python-dotenv",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+]
