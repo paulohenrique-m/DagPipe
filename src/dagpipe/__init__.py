@@ -10,6 +10,14 @@ from dagpipe.ollama_client import (
     create_client,
     create_llm_from_config,
 )
+from dagpipe.runner import (
+    EmptyResponseError,
+    EmptyTaskError,
+    TaskCommunicationError,
+    TaskError,
+    TaskExecutionError,
+    run_task,
+)
 
 __version__ = "0.1.0"
 __all__ = [
@@ -23,4 +31,10 @@ __all__ = [
     "ConnectionResult",
     "ConnectionTimeoutError",
     "ModelUnavailableError",
+    "run_task",
+    "TaskError",
+    "EmptyTaskError",
+    "EmptyResponseError",
+    "TaskCommunicationError",
+    "TaskExecutionError",
 ]
